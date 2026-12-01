@@ -23,7 +23,7 @@ test = [
     # Testing framework
     "pytest==9.1.1",
     "pytest-cov==7.1.0",
-    "pytest-asyncio==1.4.0",
+    "pytest-asyncio==1.5.0",
     # Code quality - linting and formatting (replaces flake8, black, isort)
     "ruff==0.17.3",
     # Type checking
